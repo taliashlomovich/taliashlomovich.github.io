@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css?family=Crimson+Text|Nunito+Sans|Source+Sans+3');
 :root {
-  --paper: #fefbfb;
+  --paper: #fff;
   --paper-raised: #FFFFFF;
 
   --ink: #1C1F24;
@@ -11,13 +11,11 @@
   --rule: #D7D1C2;
   --rule-strong: #B3AB92;
 
-  /* primary accent — deep slate blue */
   --blue: #2E4A6B;
   --blue-hover: #1C324B;
   --blue-soft: #E7ECF1;
   --blue-accent: #4175B6;
 
-  /* secondary accent — bottle green, stands in for the old rust/terracotta */
   --green: #3A6152;
   --green-hover: #294539;
   --green-soft: #E1E9E2;
@@ -81,16 +79,6 @@ body {
 ::selection {
   background: var(--green-soft);
   color: var(--green-hover);
-}
-
-.top-rule {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: var(--blue-accent);
-  z-index: 1001;
 }
 
 /* =========================================================
@@ -414,7 +402,7 @@ li { margin-bottom: .4rem; }
   /* Fixed 230px right column prevents sizing calculation failures */
   grid-template-columns: minmax(0, 1fr) 230px; 
   column-gap: 2rem;
-  align-items: center; /* Vertically centers both columns */
+  align-items: center; 
 }
 
 /* Text Content Wrapper */
@@ -477,7 +465,6 @@ li { margin-bottom: .4rem; }
   font-size: 0.88rem;
 }
 
-/* Image Container - Constrained to prevent blowing up */
 .project-image {
   margin: 0;
   width: 100%;
