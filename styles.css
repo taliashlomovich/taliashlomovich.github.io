@@ -1,20 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap');
-@import url('https://fonts.googleapis.com/css?family=Crimson+Text|Nunito+Sans|Source+Sans+3');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
 :root {
-  --paper: #fff;
-  --paper-raised: #FFFFFF;
+  --paper: #F5F5F2;
+  --paper-raised: #F5F5F2;
 
-  --ink: #1C1F24;
-  --ink-soft: #5B6270;
-  --ink-faint: #8B909C;
+  --ink: #292D2B;
+  --ink-soft: #263A35;
+  --ink-faint: #D9DED8;
 
-  --rule: #D7D1C2;
-  --rule-strong: #B3AB92;
+  --rule: #3A6152;
+  --rule-strong: #3A6152;
 
-  --blue: #2E4A6B;
-  --blue-hover: #1C324B;
+  --blue: #73928b;
+  --blue-hover: #71877A;
   --blue-soft: #E7ECF1;
-  --blue-accent: #4175B6;
+  --blue-accent: #a11b3b;
 
   --green: #3A6152;
   --green-hover: #294539;
@@ -40,6 +41,7 @@
   --blue: #8AACD1;
   --blue-hover: #A9C4E2;
   --blue-soft: #1E2733;
+  --blue-accent:#dcc2c8;
 
   --green: #7CAB94;
   --green-hover: #99C0AC;
@@ -90,7 +92,6 @@ nav {
   top: 3px;
   width: 100%;
   background: var(--paper);
-  border-bottom: 1px solid var(--rule);
   z-index: 1000;
 }
 
@@ -118,17 +119,14 @@ nav {
   color: var(--ink-soft);
   text-decoration: none;
   padding-bottom: 3px;
-  border-bottom: 1px solid transparent;
 }
 
 .nav-links a:hover {
   color: var(--ink);
-  border-bottom-color: var(--rule-strong);
 }
 
 .nav-links a.active {
   color: var(--green);
-  border-bottom-color: var(--green);
 }
 
 /* =========================================================
@@ -204,16 +202,16 @@ header {
 }
 
 h1 {
-  font-family: Crimson-Text, serif;
+  font-family: 'Lora', serif;
   font-size: clamp(2.3rem, 4vw, 3rem);
-  font-weight: 500;
+  font-weight: 400;
   letter-spacing: -.01em;
   color: var(--ink);
   margin: 0 0 .35rem;
 }
 
 .role-line {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Lora', Georgia, serif;
   font-style: italic;
   font-size: 1.05rem;
   color: var(--ink-soft);
@@ -225,9 +223,9 @@ h1 {
 }
 
 h2 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(1.4rem, 2vw, 1.7rem);
-  font-weight: 600;
+  font-family: 'Lora', serif;
+  font-size: clamp(2rem, 2vw, 1.7rem);
+  font-weight: 400;
   margin-top: 1em;
   margin-bottom: 1.1rem;
   display: flex;
@@ -236,9 +234,9 @@ h2 {
 }
 
 h3 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: 'Lora', serif;
   font-size: 1.2rem;
-  font-weight: 600;
+  font-weight: 400;
   margin-top: 1.3rem;
   margin-bottom: .5rem;
 }
@@ -262,20 +260,16 @@ p {
 strong { font-weight: 600; }
 
 a {
-  color: var(--blue);
+  color: var(--blue-accent);
   text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
+  text-decoration-color: #F5F5F2;
+  text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
 }
 
 a:hover {
-  color: var(--blue-hover);
-  text-decoration-color: var(--blue-hover);
-}
-
-a:focus-visible {
-  outline: 2px solid var(--blue-hover);
-  outline-offset: 2px;
+  text-decoration-color: #292D2B;
 }
 
 blockquote {
@@ -298,7 +292,6 @@ blockquote {
 .profile-pic-figure img {
   width: 100%;
   display: block;
-  border: 1px solid var(--rule-strong);
 }
 
 .profile-pic-figure figcaption {
@@ -381,16 +374,6 @@ li { margin-bottom: .4rem; }
 }
 
 /* =========================================================
-   SECTION DIVIDER
-   ========================================================= */
-
-.section-divider {
-  height: 1px;
-  background: var(--rule);
-  margin: 3rem 0 2rem;
-}
-
-/* =========================================================
    PROJECT / PUBLICATION CARD
    (used on research / projects pages)
    ========================================================= */
@@ -422,9 +405,9 @@ li { margin-bottom: .4rem; }
 
 .project-title {
   margin: 0;
-  font-family: 'Inter', sans-serif;
-  font-size: 1.15rem;
-  font-weight: 600;
+  font-family: 'Lora', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
 }
 
 /* Text Content */
@@ -510,7 +493,6 @@ figcaption {
   font-family: 'Inter', sans-serif;
   font-size: .88rem;
   padding-top: 1.4rem;
-  border-top: 1px solid var(--rule);
 }
 
 .footer-icons {
@@ -524,7 +506,8 @@ figcaption {
   align-items: center;
   gap: .55rem;
   color: var(--ink-soft);
-  text-decoration: none;
+  
+  ;
 }
 
 .footer-icons a:hover {
@@ -560,7 +543,6 @@ figcaption {
     gap: 1rem;
     padding: 1rem;
     background: var(--paper);
-    border: 1px solid var(--rule);
     box-shadow: var(--shadow-soft);
   }
 
